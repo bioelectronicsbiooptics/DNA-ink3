@@ -1,6 +1,6 @@
 # DNA-ink3
 
-Code for the manuscript **"A Design-Guided Framework for Efficient and Scalable DNA Data Storage Decoding"** (Kang T, Song Y; submitted to *Briefings in Bioinformatics*).
+Code for the manuscript **"A Design-Guided Framework for Efficient and Scalable DNA Data Storage Decoding"** (Kang T, Song Y).
 
 The decoder assigns reads to oligo groups by the designed index region instead of full-read alignment, then reconstructs the payload with consensus, inner Reed–Solomon (RS) and outer XOR error correction. This repository contains the baseline decoder and the scripts for down-sampling and read-batch decoding.
 
