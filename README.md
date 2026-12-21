@@ -53,6 +53,18 @@ python decoders/run_read_batch.py --name Jikji6 \
 
 Add `--reference designed_sequences.txt` (one designed oligo per line) to report consensus accuracy. A batch is counted as recovered when every facet of the original STL is matched within 10⁻³ coordinate units and no extra facets are present.
 
+## Citation
+
+Kang T, Song Y. A Design-Guided Framework for Efficient and Scalable DNA Data Storage Decoding. Submitted to *Briefings in Bioinformatics*. *(To be updated upon publication.)*
+
+```bibtex
+@unpublished{kang_song_designguided_decoding,
+  author = {Kang, T. and Song, Y.},
+  title  = {A Design-Guided Framework for Efficient and Scalable {DNA} Data Storage Decoding},
+  note   = {Submitted to Briefings in Bioinformatics; to be updated upon publication}
+}
+```
+
 ## License
 
 MIT License (see `LICENSE`).
